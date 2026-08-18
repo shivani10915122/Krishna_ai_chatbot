@@ -1,6 +1,8 @@
 import streamlit as st
 from groq import Groq
-client=Groq(api_key=st.secrets API_KEY)
+client=Groq(
+    api_key=st.secrets["api_key"]
+)
 st.title(" krishna AI chatbot")
 st.write("Ask anything")
 user_question=st.text_input("Enter your question")
